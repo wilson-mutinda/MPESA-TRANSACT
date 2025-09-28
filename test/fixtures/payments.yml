@@ -1,0 +1,19 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  item: MyString
+  amount: MyString
+  phone: MyString
+  status: MyString
+  transaction_date: 2025-09-28 09:55:33
+  mpesa_receipt_number: MyString
+  checkout_request_id: MyString
+
+two:
+  item: MyString
+  amount: MyString
+  phone: MyString
+  status: MyString
+  transaction_date: 2025-09-28 09:55:33
+  mpesa_receipt_number: MyString
+  checkout_request_id: MyString
